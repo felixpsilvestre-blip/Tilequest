@@ -27,9 +27,14 @@ jobs:
           echo "===== SETTINGS.GRADLE ====="
           cat TileQuestAndroid/settings.gradle
         run: |
-          find . -name "gradle-wrapper.properties" -print
-          find . -name "build.gradle*" -print
-          find . -name "settings.gradle*" -print
+                - name: Check Gradle configuration
+        run: |
+          echo "===== MAIN BUILD.GRADLE ====="
+          cat TileQuestAndroid/build.gradle
+          echo "===== APP BUILD.GRADLE ====="
+          cat TileQuestAndroid/app/build.gradle
+          echo "===== SETTINGS.GRADLE ====="
+          cat TileQuestAndroid/settings.gradle
       - name: Set up Java
         uses: actions/setup-java@v5
         with:
