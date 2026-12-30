@@ -1,4 +1,3 @@
-
 name: Build Tile Quest Android
 
 on:
@@ -16,19 +15,17 @@ jobs:
 
       - name: Extract game project
         run: unzip -q TileQuestAndroid_Source.zip
-      
-      - name: Update Android Gradle Plugin
-        run: sed -i "s/8.7.3/9.4.0/" TileQuestAndroid/build.gradle: 
-             Set up Java
+
+      - name: Set up Java
         uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle
+        uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version:'8.14.9'
+          gradle-version: '8.14.9'
 
       - name: Build Android game
         working-directory: TileQuestAndroid
