@@ -16,7 +16,14 @@ jobs:
 
       - name: Extract game project
         run: unzip -q TileQuestAndroid_Source.zip
-      - name: Check Gradle configuration
+      - name:       - name: Check Gradle configuration
+        run: |
+          echo "===== MAIN BUILD.GRADLE ====="
+          cat TileQuestAndroid/build.gradle
+          echo "===== APP BUILD.GRADLE ====="
+          cat TileQuestAndroid/app/build.gradle
+          echo "===== SETTINGS.GRADLE ====="
+          cat TileQuestAndroid/settings.gradle
         run: |
           find . -name "gradle-wrapper.properties" -print
           find . -name "build.gradle*" -print
