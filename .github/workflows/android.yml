@@ -29,6 +29,8 @@ jobs:
         run: |
                 - name: Check Gradle configuration
         run: |
+                - name: Check Gradle configuration
+        run: |
           echo "===== MAIN BUILD.GRADLE ====="
           cat TileQuestAndroid/build.gradle
           echo "===== APP BUILD.GRADLE ====="
