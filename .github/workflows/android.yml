@@ -18,8 +18,8 @@ jobs:
         run: unzip -q TileQuestAndroid_Source.zip
       - name: Update Android Gradle Plugin
         run: |
-              sed -i "s/version '8.7.3'/version '9.4.0'/" 
-              TileQuestAndroid/build.gradle
+          sed -i "s/version '8.7.3'/version '9.4.0'/" TileQuestAndroid/build.gradle
+          cat TileQuestAndroid/build.gradlemñ
       - name: Set up Java
         uses: actions/setup-java@v5
         with:
