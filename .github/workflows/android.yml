@@ -21,7 +21,8 @@ jobs:
               sed -i "s/version 
               '8.7.3'/version '9.4.0'/" 
                  TileQuestAndroid/build.gradle
-                cat TileQuestAndroid/build.gradle
+                cat TileQuestAndroid/
+              build.gradle
       - name: Set up Java
         uses: actions/setup-java@v5
         with:
