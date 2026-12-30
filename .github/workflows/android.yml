@@ -16,14 +16,9 @@ jobs:
 
       - name: Extract game project
         run: unzip -q TileQuestAndroid_Source.zip
-      - name: Check Gradle configuration
+      - name: Update Android Gradle Plugin
         run: |
-          echo "===== MAIN BUILD.GRADLE ====="
-          cat TileQuestAndroid/build.gradle
-          echo "===== APP BUILD.GRADLE ====="
-          cat TileQuestAndroid/app/build.gradle
-          echo "===== SETTINGS.GRADLE ====="
-          cat TileQuestAndroid/settings.gradle
+          sed -i "s/version '8.7.3'/version '9.4.0'/" TileQuestAndroid/build.gradle
       - name: Set up Java
         uses: actions/setup-java@v5
         with:
