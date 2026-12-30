@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract game project
         run: unzip -q TileQuestAndroid_Source.zip
-      -       - name: Check Gradle configuration
+      -       - name: Check Gradle configuratio
         run: |
           echo "===== MAIN BUILD.GRADLE ====="
           cat TileQuestAndroid/build.gradle
